@@ -1,0 +1,14 @@
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        t = ""
+        for c in s:
+            if c.isalpha():
+                t+=c
+        t=t.lower()
+        rev = "".join(reversed(t.lower()))
+        if t==rev:
+            return True        
+
+
+        return False
+        
